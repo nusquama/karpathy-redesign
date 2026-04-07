@@ -259,16 +259,28 @@ h2.section::after{content:"";flex:1;border-bottom:1px dashed var(--line);margin-
   margin:0;font-size:17px;line-height:1.55;color:var(--ink-2);
 }
 
-/* ---------- sub-list inside timeline rows / teaching ---------- */
-.row .sub-list,
-.teaching .sub-list{
+/* ---------- sub-list inside timeline rows ---------- */
+.row .sub-list{
   margin:8px 0 12px 0;padding-left:22px;
   font-size:16px;line-height:1.55;color:var(--ink-2);
 }
-.row .sub-list li,
-.teaching .sub-list li{margin-bottom:5px}
+.row .sub-list li{margin-bottom:5px}
 .row p + p{margin-top:10px}
 .row p strong{color:var(--ink);font-weight:600}
+
+/* ---------- teaching sub-list (horizontal, centered, like Karpathy's site) ---------- */
+.teaching .sub-list{
+  list-style:none;
+  padding:0;margin:18px 0;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:0;
+  font-size:16px;
+}
+.teaching .sub-list li{
+  margin:0;padding:0 20px;
+  border-right:1px solid var(--line-2);
+  line-height:1.4;
+}
+.teaching .sub-list li:last-child{border-right:0}
 
 /* ---------- featured talks (card grid) ---------- */
 .talks{
